@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NoXus RP - Server Rules</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+<body class="bg-gray-900 text-white min-h-screen">
+    <custom-navbar></custom-navbar>
+
+    <main class="container mx-auto px-4 py-8">
+        <div class="text-center mb-12">
+            <h1 class="text-5xl font-bold mb-4 bg-clip-text text-transparent bg-gradient-to-r from-purple-500 to-red-500">
+                NoXus Roleplay Rules
+            </h1>
+            <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+                The complete guide to maintaining quality roleplay on our server. Violations may result in bans.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Rule cards will be populated by JavaScript -->
+        </div>
+
+        <div class="mt-16 bg-gray-800 rounded-xl p-8 max-w-4xl mx-auto">
+            <h2 class="text-3xl font-bold mb-6 text-center">Important Notes</h2>
+            <ul class="space-y-4 text-gray-300">
+                <li class="flex items-start">
+                    <i data-feather="alert-triangle" class="text-yellow-400 mr-3 mt-1"></i>
+                    <span>All rules are enforced by our admin team. Report violations in #reports on Discord.</span>
+                </li>
+                <li class="flex items-start">
+                    <i data-feather="shield" class="text-blue-400 mr-3 mt-1"></i>
+                    <span>First offenses typically result in warnings. Repeated violations lead to temporary or permanent bans.</span>
+                </li>
+                <li class="flex items-start">
+                    <i data-feather="help-circle" class="text-green-400 mr-3 mt-1"></i>
+                    <span>If you're unsure about a rule, ask staff before taking action in-game.</span>
+                </li>
+            </ul>
+        </div>
+    </main>
+
+    <custom-footer></custom-footer>
+
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="script.js"></script>
+    <script>
+        feather.replace();
+    </script>
+</body>
+</html>
